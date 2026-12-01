@@ -22,3 +22,6 @@
 [submodule "vinci_intercompany_order_management"]
 	path = vinci_intercompany_order_management
 	url = git@github.com:onurdnz1/vinci_intercompany_order_management.git
+[submodule "vinci_powerbi_embed"]
+	path = vinci_powerbi_embed
+	url = git@github.com:mikailboke/vinci_powerbi_embed.git
